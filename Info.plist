@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>Video Frame Sampler</string>
+	<key>CFBundleExecutable</key>
+	<string>VideoFrameSampler</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.codex.VideoFrameSampler</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleDocumentTypes</key>
+	<array><dict>
+		<key>CFBundleTypeName</key><string>调校片段</string>
+		<key>CFBundleTypeRole</key><string>Viewer</string>
+		<key>LSHandlerRank</key><string>Owner</string>
+		<key>LSItemContentTypes</key><array><string>local.codex.videoframesampler.clip</string></array>
+	</dict></array>
+	<key>UTExportedTypeDeclarations</key>
+	<array><dict>
+		<key>UTTypeIdentifier</key><string>local.codex.videoframesampler.clip</string>
+		<key>UTTypeDescription</key><string>Video Frame Sampler 调校片段</string>
+		<key>UTTypeConformsTo</key><array><string>public.json</string></array>
+		<key>UTTypeTagSpecification</key><dict>
+			<key>public.filename-extension</key><array><string>vfsclip</string></array>
+		</dict>
+	</dict></array>
+	<key>CFBundleName</key>
+	<string>VideoFrameSampler</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.6</string>
+	<key>CFBundleVersion</key>
+	<string>7</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSSupportsAutomaticGraphicsSwitching</key>
+	<true/>
+</dict>
+</plist>
